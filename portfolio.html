@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | Abeigh-Tech</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-banner { background: var(--navy); color: #fff; text-align: center; padding: 160px 20px 80px; }
+        .page-banner h1 { font-size: 3rem; margin-bottom: 10px; }
+        .page-banner h1 span { color: var(--gold); }
+        .page-banner p { color: #94a3b8; }
+        .portfolio-grid { padding: 80px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; max-width: 1400px; margin: 0 auto; }
+        .port-card { border-radius: 24px; overflow: hidden; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.4s; }
+        .port-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .port-card img { width: 100%; height: 300px; object-fit: cover; transition: 0.5s; }
+        .port-card:hover img { transform: scale(1.05); }
+        .port-info { padding: 25px; }
+        .port-info h3 { color: var(--navy); margin-bottom: 8px; }
+        .port-info p { color: #64748b; font-size: 0.95rem; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+
+    <header>
+        <a href="index.html" class="logo">ABEIGH<span>-TECH</span></a>
+        <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">&#9776;</button>
+        <nav>
+            <ul>
+                <li><a href="systems.html">Systems</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <h1>Project <span>Portfolio</span></h1>
+        <p>Browse our high-end installations across Nigeria. Replace the image URLs below with your actual past work photos.</p>
+    </div>
+
+    <section class="portfolio-grid">
+        <div class="port-card">
+            <img src="https://i.ibb.co/67V2T3Gs/IMG-20260627-WA0008.jpg" alt="Project 1">
+            <div class="port-info"><h3>5KVA Luxury Home</h3><p>Complete silent power integration in Lekki, Lagos. Zero noise, zero diesel.</p></div>
+        </div>
+        <div class="port-card">
+            <img src="https://i.ibb.co/5gwSHcHs/IMG-20260627-WA0014.jpg" alt="Project 2">
+            <div class="port-info"><h3>10KVA Corporate Office</h3><p>Replaced massive diesel generators for a top IT firm in Victoria Island.</p></div>
+        </div>
+        <div class="port-card">
+            <img src="https://i.ibb.co/KcvKqW50/IMG-20260627-WA0006.jpg" alt="Project 3">
+            <div class="port-info"><h3>20KVA Industrial Complex</h3><p>Heavy duty energy infrastructure in Abuja. 24/7 power guaranteed.</p></div>
+        </div>
+        <div class="port-card">
+            <img src="https://i.ibb.co/5hJ1MMJG/IMG-20260627-WA0010.jpg" alt="Project 4">
+            <div class="port-info"><h3>High-Capacity Battery Bank</h3><p>Neat, professional wiring for maximum safety and efficiency.</p></div>
+        </div>
+        <div class="port-card">
+            <img src="https://i.ibb.co/1GGtWKNH/IMG-20260627-WA0013.jpg" alt="Project 5">
+            <div class="port-info"><h3>Commercial Solar Roof</h3><p>Maximizing space for a large office building in Ilorin.</p></div>
+        </div>
+        <div class="port-card">
+            <img src="https://i.ibb.co/Rp1skM71/IMG-20260627-131955-602.jpg" alt="Project 6">
+            <div class="port-info"><h3>Estate Inverter Room</h3><p>Clean setup for a luxury estate in Port Harcourt.</p></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div><h3>ABEIGH-TECH</h3><p>Premium solar engineering. We don't just install panels; we build reliable, modern power infrastructures.</p></div>
+            <div><h3>QUICK LINKS</h3><p><a href="systems.html">Solar Systems</a></p><p><a href="portfolio.html">Portfolio</a></p><p><a href="contact.html">Contact Us</a></p></div>
+            <div><h3>CONTACT</h3><p><i class="fas fa-map-marker-alt" style="color:var(--gold); margin-right:10px;"></i>Egbejila, Boluwaji 2, Ilorin</p><p><i class="fas fa-phone" style="color:var(--gold); margin-right:10px;"></i>2349155927815</p><p><i class="fab fa-tiktok" style="color:var(--gold); margin-right:10px;"></i>@ABEIGHTECHSOLAR</p></div>
+        </div>
+        <div class="footer-bottom">© 2026 Abeigh-Tech Solar Engineering. All rights reserved.</div>
+    </footer>
+
+    <a href="https://wa.me/2349155927815" class="wa-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</body>
+</html>

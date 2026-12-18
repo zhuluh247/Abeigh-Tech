@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abeigh-Tech | Premium Solar Engineering</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .btn-outline-navy { display: inline-block; padding: 16px 40px; background: transparent; border: 2px solid var(--navy); color: var(--navy); font-family: 'Inter'; font-weight: 700; font-size: 0.95rem; text-decoration: none; border-radius: 50px; transition: 0.4s; text-transform: uppercase; letter-spacing: 1px; margin-left: 15px; }
+        .btn-outline-navy:hover { background: var(--navy); color: #fff; transform: translateY(-3px); box-shadow: 0 20px 40px rgba(15, 23, 42, 0.3); }
+        @media (max-width: 480px) { .btn-outline-navy { margin-left: 0; margin-top: 10px; } }
+        
+        .p-card-price { background: #ffffff !important; padding: 10px 25px !important; border-radius: 50px !important; font-weight: 900 !important; color: var(--gold) !important; font-size: 1.3rem !important; box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important; border: 1px solid #fff !important; z-index: 2 !important; backdrop-filter: none !important; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo">ABEIGH<span>-TECH</span></a>
+        <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">&#9776;</button>
+        <nav>
+            <ul>
+                <li><a href="systems.html">Systems</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SLIDER -->
+    <section class="hero-slider">
+        <div class="slide active"><img src="https://i.ibb.co/Rp1skM71/IMG-20260627-131955-602.jpg" alt="Solar"><div class="slide-overlay"></div></div>
+        <div class="slide"><img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=2070&auto=format&fit=crop" alt="Building"><div class="slide-overlay"></div></div>
+        <div class="slide"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2071&auto=format&fit=crop" alt="Panels"><div class="slide-overlay"></div></div>
+        <div class="hero-content">
+            <h1>Premium Solar <br><span>Engineering.</span></h1>
+            <p>We design and install high-capacity, silent solar infrastructures for luxury residences and massive corporate facilities across Nigeria.</p>
+            <div>
+                <a href="systems.html" class="btn-modern">Explore Systems</a>
+                <a href="contact.html" class="btn-outline-navy">Contact Us</a>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <button class="s-dot active" onclick="goToSlide(0)"></button>
+            <button class="s-dot" onclick="goToSlide(1)"></button>
+            <button class="s-dot" onclick="goToSlide(2)"></button>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stat-card glass"><h2>36</h2><p>States Covered</p></div>
+        <div class="stat-card glass"><h2>120+</h2><p>Projects Done</p></div>
+        <div class="stat-card glass"><h2>24/7</h2><p>Tech Support</p></div>
+        <div class="stat-card glass"><h2>100%</h2><p>Off-Grid Ready</p></div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="packages" id="systems">
+        <div class="section-title">
+            <h2>Solar <span>Systems</span></h2>
+            <p>Hyper-optimized, reliable packages engineered for maximum efficiency. Installation included.</p>
+        </div>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab(event, 't1')">Semi-Premium Packages</button>
+            <button class="tab-btn" onclick="switchTab(event, 't2')">Student Packages</button>
+            <button class="tab-btn" onclick="switchTab(event, 't3')">Premium Packages</button>
+        </div>
+        
+        <!-- TAB 1: SEMI-PREMIUM -->
+        <div id="t1" class="tab-content active">
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/qFxwTf4C/IMG-20260717-020131-087.jpg" alt="Semi-Premium 3kva"><div class="p-card-price">₦1.8M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 01</h3><p class="p-card-sub">3KVA Hybrid Solar Power System · 2.56kWh Battery · 15hrs on 150W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>3KVA Hybrid Inverter</li><li>2.56kWh Battery</li><li>600W x 3 Solar Panels</li><li>Complete Protection Kit + Cables + Breaker Box</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>Standing fan</li><li>Blender</li><li>Freezer / Fridge</li><li>Washing machine</li><li>2 LED/plasma TV</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2001%20(3KVA%20-%20%E2%82%A61.8M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/35sxrppW/IMG-20260717-020745-482.jpg" alt="Semi-Premium 4kva 2m"><div class="p-card-price">₦2M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 02</h3><p class="p-card-sub">4KVA Hybrid Solar Power System · 2.5kWh Battery · 15hrs on 150W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>4KVA Hybrid Inverter</li><li>2.5kWh Battery</li><li>600W x 5 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>Standing fan</li><li>Blender</li><li>Freezer / Fridge</li><li>Washing machine</li><li>2 LED/plasma TV</li><li>3 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2001%20(4KVA%20-%20%E2%82%A62M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/Df7VWR8T/IMG-20260717-020935-247.jpg" alt="Semi-Premium 4kva 2.6m"><div class="p-card-price">₦2.6M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 03</h3><p class="p-card-sub">4KVA Hybrid Solar Power System · 5kWh Battery · 15hrs on 150W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>4KVA Hybrid Inverter</li><li>5kWh Battery</li><li>600W x 4 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>Standing fan</li><li>Blender</li><li>Freezer / Fridge</li><li>Washing machine</li><li>2 LED/plasma TV</li><li>3 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2003%20(4KVA%20-%20%E2%82%A62.6M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/8LRSnFpS/IMG-20260717-021131-467.jpg" alt="Semi-Premium 6kva 2.8m"><div class="p-card-price">₦2.8M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 04</h3><p class="p-card-sub">6KVA Hybrid Solar Power System · 5kWh Battery · 20hrs on 200W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>6KVA Hybrid Inverter</li><li>5kWh Battery</li><li>600W x 5 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>4 Standing fan</li><li>1 Blender</li><li>1 Freezer / Washing Machine</li><li>1 HP AC / Pumping Machine</li><li>2 LED/plasma TV</li><li>1 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2002%20(6KVA%20-%20%E2%82%A62.8M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/SX5Vbm2j/IMG-20260717-021444-926.jpg" alt="Semi-Premium 6kva 4.5m"><div class="p-card-price">₦4.5M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 05</h3><p class="p-card-sub">6KVA Hybrid Solar Power System · 10kWh Battery · 20hrs on 400W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>6KVA Hybrid Inverter</li><li>10kWh Battery</li><li>600W x 8 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>Standing fan</li><li>3 Freezers</li><li>2 Washing machine</li><li>1 HP AC / Pumping Machine</li><li>2 LED/plasma TV</li><li>3 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2003%20(6KVA%20-%20%E2%82%A64.5M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/ynh0ysq2/IMG-20260717-021614-435.jpg" alt="Semi-Premium 6kva 5.5m"><div class="p-card-price">₦5.5M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-sun"></i> SEMI-PREMIUM PACKAGE 06</h3><p class="p-card-sub">6KVA Hybrid Solar Power System · 15kWh Battery · 24hrs on 500W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>6KVA Hybrid Inverter</li><li>15kWh Battery</li><li>600W x 10 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>5 Standing fan</li><li>3 Freezers</li><li>2 Washing machine</li><li>3 HP AC / Pumping Machine</li><li>3 LED/plasma TV</li><li>4 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2003%20(6KVA%20-%20%E2%82%A65.5M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+        </div>
+        
+        <!-- TAB 2: STUDENT -->
+        <div id="t2" class="tab-content">
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/DPqBnGWQ/IMG-20260717-022023-028.jpg" alt="Student 01"><div class="p-card-price">₦500K</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-user-graduate"></i> STUDENT PACKAGE 01</h3><p class="p-card-sub">1000W Complete Solar Power System · 1kWh Battery · 7hrs on 100W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>1000W Pure Sine Wave Inverter</li><li>1kWh Lithium Battery LiFePO4</li><li>40A Solar Charge Controller</li><li>200W x 2 Solar Panels</li><li>DC & AC Cables</li><li>MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>5 Lighting point</li><li>1 Standing fan</li><li>1 LED / Plasma TV</li><li>2 Laptops</li><li>1 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20STUDENT%20PACKAGE%2001%20(1000W%20-%20%E2%82%A6500K)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/8g0mw7VW/IMG-20260717-021843-366.jpg" alt="Student 02"><div class="p-card-price">₦640K</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-user-graduate"></i> STUDENT PACKAGE 02</h3><p class="p-card-sub">3000W Complete Solar Power System · 1.2kWh Battery · 10hrs on 100W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>3000W Pure Sine Wave Inverter</li><li>1.2kWh Lithium Battery LiFePO4</li><li>60A Solar Charge Controller</li><li>200W x 3 Solar Panels</li><li>DC & AC Cables</li><li>MC4 Connectors</li><li>Mounting Structure</li><li>DC Protection Kit</li><li>AC Protection Kit</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>5 Lighting point</li><li>2 Standing fan</li><li>1 LED / Plasma TV</li><li>1 DSTV Decoder</li><li>2 Laptop</li><li>1 Small Freezer</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20STUDENT%20PACKAGE%2002%20(3000W%20-%20%E2%82%A6640K)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+        </div>
+        
+        <!-- TAB 3: PREMIUM -->
+        <div id="t3" class="tab-content">
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/KjWCQMXX/IMG-20260717-022320-894.jpg" alt="Premium 04"><div class="p-card-price">₦9M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-bolt"></i> PREMIUM PACKAGE 01</h3><p class="p-card-sub">8KVA Hybrid Solar Power System · 20kWh Battery · 24hrs on 500W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>8KVA Hybrid Inverter</li><li>20kWh Battery</li><li>600W x 18 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>5 Standing fan</li><li>3 Freezers</li><li>2 Washing machine</li><li>3 HP AC / Pumping Machine</li><li>3 LED/plasma TV</li><li>4 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2004%20(8KVA%20-%20%E2%82%A69M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/yFvv629Z/IMG-20260717-022512-616.jpg" alt="Premium 05"><div class="p-card-price">₦12.5M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-bolt"></i> PREMIUM PACKAGE 02</h3><p class="p-card-sub">10KVA Hybrid Solar Power System · 30kWh Battery · 24hrs on 1000W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>10KVA Hybrid Inverter</li><li>30kWh Battery</li><li>600W x 24 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>7 Standing fan</li><li>6 Freezers</li><li>2 Washing machine</li><li>4 HP AC / Pumping Machine</li><li>5 LED/plasma TV</li><li>3 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2005%20(10KVA%20-%20%E2%82%A612.5M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/mFVCtDby/IMG-20260717-022702-954.jpg" alt="Premium 06"><div class="p-card-price">₦13.8M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-bolt"></i> PREMIUM PACKAGE 03</h3><p class="p-card-sub">20KVA Hybrid Solar Power System · 30kWh Battery · 24hrs on 1000W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>20KVA Hybrid Inverter</li><li>30kWh Battery</li><li>600W x 24 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting points</li><li>7 Standing fan</li><li>1 Blender</li><li>3 Freezers / Washing Machines</li><li>3 HP AC / Pumping Machine</li><li>6 LED/plasma TV</li><li>3 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2006%20(20KVA%20-%20%E2%82%A613.8M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/TBdYKxbM/IMG-20260717-022822-303.jpg" alt="Premium 07"><div class="p-card-price">₦23M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-bolt"></i> PREMIUM PACKAGE 04</h3><p class="p-card-sub">30KVA Hybrid Solar Power System · 60kWh Battery · 20hrs on 3000W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>30KVA Hybrid Inverter</li><li>60kWh Battery</li><li>600W x 48 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>15 Standing fan</li><li>10 Freezers</li><li>4 Washing machine</li><li>9 HP AC / Pumping Machine</li><li>10 LED/plasma TV</li><li>4 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2007%20(30KVA%20-%20%E2%82%A623M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+            <div class="p-card glass">
+                <div class="p-card-img"><img src="https://i.ibb.co/vx07sRZ4/IMG-20260717-022938-182.jpg" alt="Premium 08"><div class="p-card-price">₦29M</div></div>
+                <div class="p-card-body"><h3><i class="fas fa-bolt"></i> PREMIUM PACKAGE 05</h3><p class="p-card-sub">40KVA Hybrid Solar Power System · 75kWh Battery · 24hrs on 3000W Load</p><div class="specs-grid"><div class="spec-col"><h4>What's Included</h4><ul><li>40KVA Hybrid Inverter</li><li>75kWh Battery</li><li>600W x 64 Solar Panels</li><li>DC Protection Kit</li><li>AC Protection Kit</li><li>Solar Cables + MC4 Connectors</li><li>Mounting Structure</li></ul></div><div class="spec-col"><h4>Estimated Load</h4><ul><li>Lighting point</li><li>20 Standing fan</li><li>10 Freezers</li><li>5 Washing machine</li><li>15 HP AC / Pumping Machine</li><li>10 LED/plasma TV</li><li>4 Home Theater</li></ul></div></div><a href="https://wa.me/2349155927815?text=I%20want%20to%20ORDER%20FOR%20THE%20PREMIUM%20PACKAGE%2008%20(40KVA%20-%20%E2%82%A629M)" class="p-card-btn">ORDER FOR THIS PACKAGE</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI CALCULATOR -->
+    <section class="roi-section">
+        <div class="roi-container glass">
+            <h3>Stop Wasting Money on Generators</h3>
+            <p>Use our calculator to see how much you could save by switching to Abeigh-Tech Solar.</p>
+            <div class="roi-inputs">
+                <div class="input-group">
+                    <label>Daily Diesel/Petrol Spend (₦)</label>
+                    <input type="number" id="dieselSpend" value="15000" placeholder="e.g 15000">
+                </div>
+                <div class="input-group">
+                    <label>Calculation Period (Years)</label>
+                    <input type="number" id="yearsSpend" value="5" placeholder="e.g 5">
+                </div>
+            </div>
+            <button class="btn-calc" onclick="calculateSavings()">Calculate My Savings</button>
+            <div class="roi-result" id="roiResult">
+                <div class="roi-box"><h4>Total Generator Cost</h4><h2 id="totalDiesel">₦0</h2></div>
+                <div class="roi-vs">VS</div>
+                <div class="roi-box"><h4>Abeigh-Tech Solar</h4><h2 class="solar-save" id="solarCost">From ₦1.8M</h2></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D PAST WORKS (8 PICTURES) -->
+    <section class="works" id="works">
+        <div class="section-title">
+            <h2>Project <span>Portfolio</span></h2>
+            <p>Explore our high-end installation showcase.</p>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel-track" id="cTrack">
+                <div class="c-card active"><img src="https://i.ibb.co/67V2T3Gs/IMG-20260627-WA0008.jpg" alt="Work 1"><div class="c-card-overlay"><h3></h3><p>Complete silent power integration.</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/5gwSHcHs/IMG-20260627-WA0014.jpg" alt="Work 2"><div class="c-card-overlay"><h3></h3><p>Replaced massive diesel generators.</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/KcvKqW50/IMG-20260627-WA0006.jpg" alt="Work 3"><div class="c-card-overlay"><h3></h3><p>We work and blend with budget.</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/5hJ1MMJG/IMG-20260627-WA0010.jpg" alt="Work 4"><div class="c-card-overlay"><h3></h3><p>Enough panels to power complete house</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/1GGtWKNH/IMG-20260627-WA0013.jpg" alt="Work 5"><div class="c-card-overlay"><h3></h3><p>Installation Complete</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/Rp1skM71/IMG-20260627-131955-602.jpg" alt="Work 6"><div class="c-card-overlay"><h3></h3><p>Clean setup for a luxury apartment.</p></div></div>
+                <div class="c-card"><img src="https://i.ibb.co/Q3gpt0Fn/IMG-20260627-WA0004.jpg" alt="Work 7"><div class="c-card-overlay"><h3></h3><p>Powering heavy machinery off the grid.</p></div></div>
+                <div class="c-card"><img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=800&auto=format&fit=crop&sat=-100" alt="Work 8"><div class="c-card-overlay"><h3></h3><p>Expert roof mounting optimized for Nigerian weather.</p></div></div>
+            </div>
+        </div>
+        <div class="carousel-nav">
+            <button class="c-btn" onclick="rotateCarousel(-1)"><i class="fas fa-arrow-left"></i></button>
+            <button class="c-btn" onclick="rotateCarousel(1)"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (AUTO SLIDING) -->
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>Client <span>Reviews</span></h2>
+            <p>Don't just take our word for it.</p>
+        </div>
+        <div class="test-slider">
+            <div class="test-track" id="testTrack">
+                <div class="test-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Abeigh-Tech completely eliminated our ₦500k monthly diesel budget. The 20KVA system they installed runs our entire office seamlessly. Best business decision we made this year."</p>
+                    <h4>Chief Emeka O.</h4>
+                    <span>CEO, LogiTrans Logistics, Lagos</span>
+                </div>
+                <div class="test-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"I was tired of NEPA bills and generator noise. They installed a 6KVA system in my home in Ilorin. It's been 8 months of uninterrupted power. Absolute perfection."</p>
+                    <h4>Mrs. Amina B.</h4>
+                    <span>Homeowner, Ilorin</span>
+                </div>
+                <div class="test-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Their engineering team is top-tier. They handled the complex wiring for our factory's cold room without disrupting our operations. Highly professional."</p>
+                    <h4>Engr. Adewale T.</h4>
+                    <span>Operations Manager, FreshFoods Nig.</span>
+                </div>
+            </div>
+        </div>
+        <div class="test-nav">
+            <button class="test-dot active" onclick="moveTestimonial(0)"></button>
+            <button class="test-dot" onclick="moveTestimonial(1)"></button>
+            <button class="test-dot" onclick="moveTestimonial(2)"></button>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="section-title">
+            <h2>Common <span>Questions</span></h2>
+            <p>Everything you need to know before going solar.</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item glass">
+                <div class="faq-question" onclick="toggleFaq(this)">What happens when it doesn't sun or during the rainy season? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">Our systems are designed with battery banks that store excess energy from the sun. Even during a week of heavy rain, your batteries will power your home/business seamlessly. You also have the option of an automatic PHCN/Generator fallback.</div>
+            </div>
+            <div class="faq-item glass">
+                <div class="faq-question" onclick="toggleFaq(this)">Can your systems power 1.5HP or 2HP Air Conditioners? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">Yes, absolutely. Our 6KVA Heavy Duty and above systems (8KVA, 10KVA, 20KVA) are specifically engineered with high-surge capacity to handle heavy inductive loads like 1HP, 1.5HP, and 2HP ACs and industrial pumps.</div>
+            </div>
+            <div class="faq-item glass">
+                <div class="faq-question" onclick="toggleFaq(this)">Do you offer monthly maintenance or just installation? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">We offer both. While our systems are largely maintenance-free, we have premium 24/7 maintenance retainer packages for corporate clients to ensure their power infrastructure is always running at 100% efficiency.</div>
+            </div>
+            <div class="faq-item glass">
+                <div class="faq-question" onclick="toggleFaq(this)">How long does installation take? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">For residential homes (3KVA - 8KVA), installation is completed within 1 to 2 days. For massive corporate infrastructures (10KVA - 50KVA+), it typically takes between 3 to 5 days depending on complexity.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEE -->
+    <section class="guarantee">
+        <div class="section-title" style="margin-bottom: 40px;">
+            <h2 style="color:#fff;">The Abeigh-Tech <span>Guarantee</span></h2>
+        </div>
+        <div class="guarantee-grid">
+            <div class="guarantee-item">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <h3>Zero Hidden Charges</h3>
+                <p>The price you see on our packages is the final price. No surprise fees for wiring, mounting, or installation.</p>
+            </div>
+            <div class="guarantee-item">
+                <i class="fas fa-shield-halved"></i>
+                <h3>Up to 36 Months Warranty</h3>
+                <p>Every corporate and advanced system comes with an iron-clad warranty on inverters and batteries for total peace of mind.</p>
+            </div>
+            <div class="guarantee-item">
+                <i class="fas fa-clock"></i>
+                <h3>24-Hour Response Time</h3>
+                <p>If you ever experience an issue, our engineering team is on standby to respond within 24 hours, anywhere in Nigeria.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>ABEIGH-TECH</h3>
+                <p>Premium solar engineering. We don't just install panels; we build reliable, modern power infrastructures tailored to your exact load requirements.</p>
+            </div>
+            <div>
+                <h3>QUICK LINKS</h3>
+                <p><a href="systems.html">Solar Systems</a></p>
+                <p><a href="portfolio.html">Portfolio</a></p>
+                <p><a href="contact.html">Contact Us</a></p>
+            </div>
+            <div>
+                <h3>CONTACT</h3>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--gold); margin-right:10px;"></i>Egbejila, Boluwaji 2, Ilorin, Kwara State</p>
+                <p><i class="fas fa-phone" style="color:var(--gold); margin-right:10px;"></i>+2349155927815</p>
+                <p><i class="fab fa-tiktok" style="color:var(--gold); margin-right:10px;"></i>@ABEIGH-TECH</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 Abeigh-Tech Solar Engineering. All rights reserved.</div>
+    </footer>
+
+    <a href="https://wa.me/2349155927815" class="wa-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // 1. Hero Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const sDots = document.querySelectorAll('.s-dot');
+        setInterval(() => goToSlide((currentSlide + 1) % slides.length), 6000);
+        function goToSlide(index) {
+            slides[currentSlide].classList.remove('active');
+            sDots[currentSlide].classList.remove('active');
+            currentSlide = index;
+            slides[currentSlide].classList.add('active');
+            sDots[currentSlide].classList.add('active');
+        }
+
+        // 2. Tabs
+        function switchTab(e, id) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            e.currentTarget.classList.add('active');
+        }
+
+        // 3. 3D Carousel (Adjusted for 8 images)
+        const track = document.getElementById('cTrack');
+        const cards = document.querySelectorAll('.c-card');
+        const totalCards = cards.length;
+        let angle = 0;
+        let currentCard = 0;
+        function updateCarousel() {
+            cards.forEach((card, i) => {
+                card.style.transform = `rotateY(${angle + (i * (360/totalCards))}deg) translateZ(350px)`;
+                if(i === currentCard) card.classList.add('active');
+                else card.classList.remove('active');
+            });
+        }
+        updateCarousel();
+        function rotateCarousel(dir) {
+            currentCard = (currentCard + dir + totalCards) % totalCards;
+            angle -= dir * (360 / totalCards);
+            updateCarousel();
+        }
+
+        // 4. ROI Calculator
+        function calculateSavings() {
+            const spend = parseInt(document.getElementById('dieselSpend').value);
+            const years = parseInt(document.getElementById('yearsSpend').value);
+            if(isNaN(spend) || isNaN(years)) return alert("Please enter valid numbers");
+            const totalCost = spend * 365 * years;
+            document.getElementById('totalDiesel').innerText = '₦' + totalCost.toLocaleString();
+            document.getElementById('roiResult').classList.add('show');
+        }
+
+        // 5. Testimonials Auto Slider
+        let testIndex = 0;
+        const testTrack = document.getElementById('testTrack');
+        const testCards = document.querySelectorAll('.test-card');
+        const testDots = document.querySelectorAll('.test-dot');
+        setInterval(() => moveTestimonial((testIndex + 1) % testCards.length), 7000);
+        function moveTestimonial(index) {
+            testIndex = index;
+            testTrack.style.transform = `translateX(-${testIndex * 100}%)`;
+            testDots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+        }
+
+        // 6. FAQ Accordion
+        function toggleFaq(element) {
+            const item = element.parentElement;
+            const isActive = item.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+            if (!isActive) item.classList.add('active');
+        }
+    </script>
+</body>
+</html>
