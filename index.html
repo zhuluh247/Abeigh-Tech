@@ -13,20 +13,46 @@
 <meta property="og:url" content="https://abeightech.com.ng/" />
 <meta property="og:image" content="https://abeightech.com.ng/images/hero1.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A1020'/%3E%3Cpath d='M17.5 5 8 18h6l-1.5 9L23 14h-6l.5-9z' fill='%23F59E0B'/%3E%3C/svg%3E" />
-
+<meta name="theme-color" content="#060607" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF1E1E'/%3E%3Cpath d='M17.5 5 8 18h6l-1.5 9L23 14h-6l.5-9z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://abeightech.com.ng/" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css" />
 <link rel="preload" as="image" href="images/hero1.jpg" fetchpriority="high" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Abeigh-Tech",
+  "description": "Premium solar engineering — hybrid solar system design and installation for homes and businesses across Nigeria.",
+  "url": "https://abeightech.com.ng/",
+  "telephone": "+2349155927815",
+  "address": { "@type": "PostalAddress", "streetAddress": "Egbejila, Boluwaji 2", "addressLocality": "Ilorin", "addressRegion": "Kwara State", "addressCountry": "NG" },
+  "priceRange": "₦500,000 – ₦29,000,000",
+  "sameAs": ["https://www.tiktok.com/@abeightechsolar"],
+  "makesOffer": { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hybrid solar system design and installation" } }
+}
+</script>
 </head>
 <body>
+
+<!-- ====== PRELOADER ====== -->
+<div id="preloader" class="preloader" aria-hidden="true">
+  <svg class="pre-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+  <div class="pre-count"><b>0</b><em>%</em></div>
+  <div class="pre-bar"><i></i></div>
+  <span class="pre-tag">System charging</span>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div id="progress" class="progress" aria-hidden="true"></div>
 
 <!-- ====== SVG SPRITE ====== -->
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
   <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-bolt-f" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.7 8.9a.6.6 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a2 2 0 0 1 2-2c2 0 4.5-1.2 6.2-2.7a1.6 1.6 0 0 1 2 0C15.5 2.8 18 4 20 4a2 2 0 0 1 2 2v7z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.5-8 12-8 12s-8-7.5-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
@@ -34,68 +60,89 @@
   <symbol id="i-tiktok" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-arrow-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
   <symbol id="i-chevron-d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.822 9.822 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24a8.2 8.2 0 0 1 5.83 2.42 8.2 8.2 0 0 1 2.42 5.83c0 4.54-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42-.14-.01-.31-.01-.48-.01-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
   <symbol id="i-inverter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M13 7l-3 5h4l-3 5"/></symbol>
   <symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M7 10v4M11 10v4"/></symbol>
-  <symbol id="i-panel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 4h14l2 12H3L5 4z"/><path d="M9 4l-2 12M15 4l2 12M4.5 8h15M3.8 12h16.4"/></symbol>
 </svg>
 
 <!-- ====== NAV ====== -->
 <header id="nav" class="nav">
   <div class="nav-inner">
-    <a href="index.html" id="navBrand" class="nav-logo">ABEIGH<span class="dot">-</span><em>TECH</em></a>
+    <a href="index.html" class="nav-logo">ABEIGH<span class="dot">-</span><em>TECH</em></a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="index.html" class="active">Home</a>
       <a href="systems.html">Systems</a>
       <a href="portfolio.html">Portfolio</a>
       <a href="contact.html">Contact</a>
-      <a href="#roi" data-scroll="roi" style="display:none"></a>
     </nav>
-    <div style="display:flex;align-items:center;gap:0.7rem;">
-      <a href="contact.html" class="btn btn-amber btn-sm nav-cta">Free Consultation</a>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-red btn-sm" data-magnet="0.2"><span class="btn-flip"><span>Free Consultation</span><span>Free Consultation</span></span></a>
       <button id="navBurger" class="nav-burger" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
-  <div id="navMobile" class="nav-mobile">
-    <div class="nav-mobile-inner">
-      <a href="index.html" class="active">Home</a>
-      <a href="systems.html">Solar Systems</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="contact.html">Contact</a>
+</header>
+
+<div id="navMobile" class="nav-mobile">
+  <div class="nav-mobile-inner">
+    <a href="index.html"><small>01</small>Home</a>
+    <a href="systems.html"><small>02</small>Systems</a>
+    <a href="portfolio.html"><small>03</small>Portfolio</a>
+    <a href="contact.html"><small>04</small>Contact</a>
+    <div class="nav-mobile-foot">
+      <a href="https://wa.me/2349155927815" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="tel:+2349155927815">Call us</a>
+      <a href="https://www.tiktok.com/@abeightechsolar" target="_blank" rel="noopener">TikTok</a>
     </div>
   </div>
-</header>
+</div>
 
 <main>
 
-  <!-- ====== HERO SLIDER ====== -->
+  <!-- ====== HERO ====== -->
   <section class="hero">
-    <div class="hero-slides">
+    <div class="hero-bg">
       <div class="hero-slide on"><img src="images/hero1.jpg" alt="Abeigh-Tech solar installation on a Nigerian home" fetchpriority="high" decoding="async" /></div>
       <div class="hero-slide"><img src="images/hero2.jpg" alt="Solar panel array at dusk" loading="lazy" decoding="async" /></div>
       <div class="hero-slide"><img src="images/hero3.jpg" alt="Solar farm — large scale renewable infrastructure" loading="lazy" decoding="async" /></div>
+      <div class="hero-grid" aria-hidden="true"></div>
     </div>
-    <div class="hero-shade"></div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
 
-    <div class="hero-content">
-      <span class="hero-kicker">Solar Engineering · Est. Ilorin</span>
-      <h1 class="hero-title">Premium Solar<br /><em>Engineering.</em></h1>
+    <div class="hero-inner">
+      <span class="hero-kicker"><i class="pulse"></i>Solar Engineering · Est. Ilorin · 24/7</span>
+      <h1 class="hero-title" data-split>
+        <span class="ln">Premium</span>
+        <span class="ln stroke">Solar</span>
+        <span class="ln red">Engineering.</span>
+      </h1>
       <p class="hero-sub">
         We design and install high-capacity, silent solar infrastructure for luxury
         residences and massive corporate facilities across Nigeria. One price.
         Zero hidden charges. 24/7 support.
       </p>
       <div class="hero-cta">
-        <a href="systems.html" class="btn btn-amber">
+        <a href="systems.html" class="btn btn-red btn-xl" data-magnet="0.25">
           Explore Systems
           <svg aria-hidden="true"><use href="#i-arrow"/></svg>
         </a>
-        <a href="contact.html" class="btn btn-ghost-light">Contact Us</a>
+        <a href="contact.html" class="btn btn-ghost">Contact Us</a>
       </div>
+    </div>
+
+    <div class="hero-meta">abeightech.com.ng — Kwara State · <b data-clock>00:00:00</b> WAT</div>
+
+    <div class="hero-bolt-badge" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 110 110" fill="none">
+        <circle cx="55" cy="55" r="53" stroke="rgba(255,30,30,.5)" stroke-width="1.5" stroke-dasharray="8 7"/>
+      </svg>
+      <svg class="core" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
     </div>
 
     <div class="hero-dots">
@@ -103,20 +150,29 @@
       <button class="hero-dot" aria-label="Slide 2"></button>
       <button class="hero-dot" aria-label="Slide 3"></button>
     </div>
-    <span class="hero-scroll">
-      Scroll
-      <svg aria-hidden="true"><use href="#i-chevron-d"/></svg>
-    </span>
+    <span class="hero-scroll">Scroll<i></i></span>
   </section>
+
+  <!-- ====== MARQUEE 1 ====== -->
+  <div class="marquee marquee-red" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Silent Power</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Zero Diesel</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>LiFePO4 Only</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Installation Included</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>24/7 Support</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Up to 36 Months Warranty</span>
+    </div>
+  </div>
 
   <!-- ====== STATS BAND ====== -->
   <div class="stats-band">
     <div class="wrap">
-      <div class="stats-grid reveal">
-        <div class="stat"><div class="v" data-count="36">0</div><div class="l">States Covered</div></div>
-        <div class="stat"><div class="v" data-count="120" data-suffix="+">0</div><div class="l">Projects Done</div></div>
-        <div class="stat"><div class="v" data-count="24/7">0</div><div class="l">Tech Support</div></div>
-        <div class="stat"><div class="v" data-count="100%" data-suffix="">0</div><div class="l">Off-Grid Ready</div></div>
+      <div class="stats-grid">
+        <div class="stat reveal" data-d="0"><div class="v" data-count="36">0</div><div class="l">States Covered</div></div>
+        <div class="stat reveal" data-d="1"><div class="v" data-count="120" data-suffix="+">0</div><div class="l">Projects Done</div></div>
+        <div class="stat reveal" data-d="2"><div class="v" data-count="24/7">0</div><div class="l">Tech Support</div></div>
+        <div class="stat reveal" data-d="3"><div class="v" data-count="100%" data-suffix="">0</div><div class="l">Off-Grid Ready</div></div>
       </div>
     </div>
   </div>
@@ -125,87 +181,104 @@
   <section class="section" id="why">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">01</span>
-        <span class="sec-kicker">Why Abeigh-Tech</span>
-        <h2 class="sec-title">Built like infrastructure,<br />not like a <span class="hl">quicksale.</span></h2>
+        <div class="sec-top"><span class="sec-num">/ 01</span><span class="sec-kicker" data-scramble>Why Abeigh-Tech</span></div>
+        <h2 class="sec-title" data-split>
+          <span class="ln">Built like infrastructure,</span>
+          <span class="ln">not like a <span class="hl">quicksale.</span></span>
+        </h2>
         <p class="sec-sub">Every Abeigh-Tech system is engineered around your actual load profile — not around what we want to sell you. That's the difference between solar that works and solar that disappoints.</p>
       </div>
 
       <div class="feature-strip">
-        <div class="feature reveal" data-d="1">
+        <div class="feature reveal" data-d="0" data-tilt>
           <span class="f-num">/ 01</span>
           <div class="f-ico"><svg aria-hidden="true"><use href="#i-inverter"/></svg></div>
           <h3>Load-First Engineering</h3>
           <p>We audit your actual consumption before recommending a system. No undersized kits. No overpriced monsters.</p>
+          <span class="feature-corner"></span>
         </div>
-        <div class="feature reveal" data-d="2">
+        <div class="feature reveal" data-d="1" data-tilt>
           <span class="f-num">/ 02</span>
           <div class="f-ico"><svg aria-hidden="true"><use href="#i-battery"/></svg></div>
           <h3>LiFePO4 Only</h3>
           <p>We install lithium iron phosphate batteries exclusively — safer, longer cycle life, and a real 10+ year service life.</p>
+          <span class="feature-corner"></span>
         </div>
-        <div class="feature reveal" data-d="3">
+        <div class="feature reveal" data-d="2" data-tilt>
           <span class="f-num">/ 03</span>
           <div class="f-ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></div>
           <h3>Installation Included</h3>
           <p>Every package price already covers complete installation, protection, cabling and mounting. What you see is what you pay.</p>
+          <span class="feature-corner"></span>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ====== MARQUEE 2 ====== -->
+  <div class="marquee marquee-white" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>₦500K Student Kits</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>₦29M Industrial Plants</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>13 Fixed-Price Systems</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Zero Hidden Charges</span>
+    </div>
+  </div>
+
   <!-- ====== PACKAGES PREVIEW ====== -->
-  <section class="section" id="packages" style="padding-top:0">
+  <section class="section" id="packages" style="padding-top:clamp(5rem,10vw,8rem)">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">02</span>
-        <span class="sec-kicker">Systems &amp; Pricing</span>
-        <h2 class="sec-title">A package for <span class="hl">every scale.</span></h2>
+        <div class="sec-top"><span class="sec-num">/ 02</span><span class="sec-kicker" data-scramble>Systems &amp; Pricing</span></div>
+        <h2 class="sec-title" data-split>
+          <span class="ln">A package for</span>
+          <span class="ln"><span class="hl">every scale.</span></span>
+        </h2>
         <p class="sec-sub">From a student's first desk setup to a 40KVA industrial plant — 13 fixed-price systems, installation included. Transparent specs on every card.</p>
-        <div style="margin-top:1.6rem;display:flex;gap:0.7rem;flex-wrap:wrap;">
-          <a href="systems.html" class="btn btn-ink">
+        <div style="margin-top:1.8rem;display:flex;gap:0.8rem;flex-wrap:wrap;">
+          <a href="systems.html" class="btn btn-white" data-magnet="0.2">
             View all 13 packages
             <svg aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </div>
       </div>
 
-      <div class="feature-strip" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
-        <div class="feature reveal" data-d="1" style="padding:0;overflow:hidden;">
+      <div class="feature-strip">
+        <a href="systems.html" class="feature reveal" data-d="0" data-tilt style="padding:0;overflow:hidden;display:block;">
           <img src="images/st1.jpg" alt="Student solar package" loading="lazy" decoding="async" style="width:100%;aspect-ratio:3/2;object-fit:cover;" />
           <div style="padding:1.5rem 1.6rem 1.7rem;">
             <span class="f-num">FROM ₦500K</span>
             <h3>Student &amp; Starter Kits</h3>
             <p>1000W–3000W complete systems. Perfect for hostels, single rooms and small offices.</p>
           </div>
-        </div>
-        <div class="feature reveal" data-d="2" style="padding:0;overflow:hidden;">
+        </a>
+        <a href="systems.html" class="feature reveal" data-d="1" data-tilt style="padding:0;overflow:hidden;display:block;">
           <img src="images/sp3.jpg" alt="Semi-premium home solar package" loading="lazy" decoding="async" style="width:100%;aspect-ratio:3/2;object-fit:cover;" />
           <div style="padding:1.5rem 1.6rem 1.7rem;">
             <span class="f-num">FROM ₦1.8M</span>
             <h3>Semi-Premium Homes</h3>
             <p>3KVA–6KVA hybrid systems. Freezers, washing machines, TVs and fans — all day, all night.</p>
           </div>
-        </div>
-        <div class="feature reveal" data-d="3" style="padding:0;overflow:hidden;">
+        </a>
+        <a href="systems.html" class="feature reveal" data-d="2" data-tilt style="padding:0;overflow:hidden;display:block;">
           <img src="images/pr3.jpg" alt="Premium industrial solar package" loading="lazy" decoding="async" style="width:100%;aspect-ratio:3/2;object-fit:cover;" />
           <div style="padding:1.5rem 1.6rem 1.7rem;">
             <span class="f-num">FROM ₦9M</span>
             <h3>Premium &amp; Industrial</h3>
             <p>8KVA–40KVA with up to 75kWh storage. Air conditioners, pumps, cold rooms, full estates.</p>
           </div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ====== ROI CALCULATOR ====== -->
-  <section class="section" id="roi" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <!-- ====== ROI (LIVE) ====== -->
+  <section class="section light" id="roi" style="border-block:1px solid var(--line-dark)">
     <div class="wrap">
       <div class="roi-card reveal">
-        <span class="sec-num">03</span>
+        <div class="sec-top"><span class="sec-num">/ 03</span><span class="sec-kicker" data-scramble>Fuel vs Solar</span></div>
         <h2 class="roi-head">Stop wasting money on <em>generators.</em></h2>
-        <p class="roi-sub">Run the numbers. Most of our clients break even within 24 months.</p>
+        <p class="roi-sub">Type your numbers — the calculator reacts live. Most of our clients break even within 24 months.</p>
 
         <div class="roi-fields">
           <div class="roi-field">
@@ -218,9 +291,9 @@
           </div>
         </div>
 
-        <button id="roiBtn" class="btn btn-amber">Calculate my savings</button>
+        <div class="roi-live"><i class="pulse"></i>Calculating live — no button needed</div>
 
-        <div id="roiOut" class="roi-out">
+        <div id="roiOut" class="roi-out show">
           <div class="roi-box bad">
             <div class="k">Total generator cost</div>
             <div class="v" id="roiDiesel">₦0</div>
@@ -231,6 +304,8 @@
             <div class="v">From ₦1.8M</div>
           </div>
         </div>
+        <p class="roi-note" id="roiVerdict"></p>
+        <p class="roi-note">Want exact numbers for your building? <a href="contact.html">Send us your appliance list</a> — an engineer replies within 24 hours.</p>
       </div>
     </div>
   </section>
@@ -240,53 +315,60 @@
     <div class="wrap">
       <div class="sec-head reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;">
         <div>
-          <span class="sec-num">04</span>
-          <span class="sec-kicker">Recent installations</span>
+          <div class="sec-top"><span class="sec-num">/ 04</span><span class="sec-kicker" data-scramble>Recent installations</span></div>
           <h2 class="sec-title">On-site <span class="hl">proof.</span></h2>
           <p class="sec-sub">Real installations across Nigeria — homes, offices, factories and estates.</p>
         </div>
         <div style="display:flex;gap:0.6rem;">
-          <button id="worksPrev" class="btn btn-ghost btn-sm" aria-label="Previous">
+          <button id="worksPrev" class="btn btn-ghost btn-sm" data-magnet="0.3" aria-label="Previous">
             <svg aria-hidden="true"><use href="#i-arrow-l"/></svg>
           </button>
-          <button id="worksNext" class="btn btn-ghost btn-sm" aria-label="Next">
+          <button id="worksNext" class="btn btn-ghost btn-sm" data-magnet="0.3" aria-label="Next">
             <svg aria-hidden="true"><use href="#i-arrow"/></svg>
           </button>
         </div>
       </div>
     </div>
 
-    <div class="works-rail" id="worksRail">
-      <div class="work-card reveal">
+    <div class="works-rail" id="worksRail" data-cursor="DRAG">
+      <div class="work-card reveal" data-d="0">
         <img src="images/w1.jpg" alt="5KVA luxury home solar installation, Lekki Lagos" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·01</span>
         <div class="cap"><strong>5KVA Luxury Home</strong><span>Lekki, Lagos — silent power integration</span></div>
       </div>
       <div class="work-card reveal" data-d="1">
         <img src="images/w2.jpg" alt="10KVA corporate office solar, Victoria Island" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·02</span>
         <div class="cap"><strong>10KVA Corporate Office</strong><span>Victoria Island — diesel generators retired</span></div>
       </div>
       <div class="work-card reveal" data-d="2">
         <img src="images/w3.jpg" alt="20KVA industrial solar complex, Abuja" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·03</span>
         <div class="cap"><strong>20KVA Industrial</strong><span>Abuja — 24/7 heavy-duty power</span></div>
       </div>
       <div class="work-card reveal" data-d="3">
         <img src="images/w4.jpg" alt="High-capacity battery bank installation" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·04</span>
         <div class="cap"><strong>Battery Bank</strong><span>Professional wiring for maximum safety</span></div>
       </div>
       <div class="work-card reveal" data-d="4">
         <img src="images/w5.jpg" alt="Commercial solar roof, Ilorin" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·05</span>
         <div class="cap"><strong>Commercial Roof</strong><span>Ilorin — space-optimised array</span></div>
       </div>
       <div class="work-card reveal" data-d="5">
         <img src="images/hero1.jpg" alt="Luxury estate inverter room, Port Harcourt" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·06</span>
         <div class="cap"><strong>Estate Inverter Room</strong><span>Port Harcourt — clean luxury setup</span></div>
       </div>
       <div class="work-card reveal" data-d="6">
         <img src="images/w7.jpg" alt="Heavy machinery powered off-grid" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·07</span>
         <div class="cap"><strong>Heavy Machinery</strong><span>Off-grid industrial power</span></div>
       </div>
       <div class="work-card reveal" data-d="7">
         <img src="images/w8.jpg" alt="Expert roof mounting optimised for Nigerian weather" loading="lazy" decoding="async" />
+        <span class="idx">PRJ·08</span>
         <div class="cap"><strong>Roof Mounting</strong><span>Optimised for Nigerian weather</span></div>
       </div>
     </div>
@@ -297,7 +379,7 @@
   <section class="section" id="testimonials" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head reveal" style="text-align:center;">
-        <span class="sec-kicker" style="justify-content:center;">Client Reviews</span>
+        <div class="sec-top" style="justify-content:center;"><span class="sec-kicker" data-scramble style="justify-content:center;">Client Reviews</span></div>
         <h2 class="sec-title">Don't take <span class="hl">our word for it.</span></h2>
       </div>
 
@@ -334,25 +416,25 @@
   <section class="section" id="faq" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head reveal" style="text-align:center;">
-        <span class="sec-kicker" style="justify-content:center;">Common Questions</span>
+        <div class="sec-top" style="justify-content:center;"><span class="sec-kicker" data-scramble style="justify-content:center;">Common Questions</span></div>
         <h2 class="sec-title">Everything you need<br />to know <span class="hl">before going solar.</span></h2>
       </div>
 
       <div class="faq-list">
-        <div class="faq-item reveal" data-d="1">
-          <button class="faq-q">What happens when there's no sun or during the rainy season?<span class="pm">+</span></button>
+        <div class="faq-item reveal" data-d="0">
+          <button class="faq-q">What happens when there's no sun or during the rainy season?<span class="pm"></span></button>
           <div class="faq-a"><p>Our systems are designed with battery banks that store excess energy from the sun. Even during a week of heavy rain, your batteries will power your home or business seamlessly. You also have the option of an automatic PHCN/generator fallback.</p></div>
         </div>
-        <div class="faq-item reveal" data-d="2">
-          <button class="faq-q">Can your systems power 1.5HP or 2HP air conditioners?<span class="pm">+</span></button>
+        <div class="faq-item reveal" data-d="1">
+          <button class="faq-q">Can your systems power 1.5HP or 2HP air conditioners?<span class="pm"></span></button>
           <div class="faq-a"><p>Yes, absolutely. Our 6KVA Heavy Duty systems and above (8KVA, 10KVA, 20KVA) are specifically engineered with high-surge capacity to handle heavy inductive loads like 1HP, 1.5HP and 2HP ACs and industrial pumps.</p></div>
         </div>
-        <div class="faq-item reveal" data-d="3">
-          <button class="faq-q">Do you offer monthly maintenance or just installation?<span class="pm">+</span></button>
+        <div class="faq-item reveal" data-d="2">
+          <button class="faq-q">Do you offer monthly maintenance or just installation?<span class="pm"></span></button>
           <div class="faq-a"><p>We offer both. While our systems are largely maintenance-free, we have premium 24/7 maintenance retainer packages for corporate clients to ensure their power infrastructure is always running at 100% efficiency.</p></div>
         </div>
-        <div class="faq-item reveal" data-d="4">
-          <button class="faq-q">How long does installation take?<span class="pm">+</span></button>
+        <div class="faq-item reveal" data-d="3">
+          <button class="faq-q">How long does installation take?<span class="pm"></span></button>
           <div class="faq-a"><p>For residential homes (3KVA – 8KVA), installation is completed within 1 to 2 days. For massive corporate infrastructures (10KVA – 50KVA+), it typically takes between 3 to 5 days depending on complexity.</p></div>
         </div>
       </div>
@@ -363,21 +445,21 @@
   <section class="section band-dark">
     <div class="wrap">
       <div class="sec-head reveal" style="text-align:center;">
-        <span class="sec-kicker" style="justify-content:center;">The Abeigh-Tech Guarantee</span>
-        <h2 class="sec-title">Zero surprises. <span class="hl" style="color:var(--amber)">Ever.</span></h2>
+        <div class="sec-top" style="justify-content:center;"><span class="sec-kicker" data-scramble style="justify-content:center;">The Abeigh-Tech Guarantee</span></div>
+        <h2 class="sec-title">Zero surprises. <span class="hl">Ever.</span></h2>
       </div>
       <div class="guar-grid">
-        <div class="guar reveal" data-d="1">
+        <div class="guar reveal" data-d="0">
           <div class="g-ico"><svg aria-hidden="true"><use href="#i-doc"/></svg></div>
           <h3>Zero Hidden Charges</h3>
           <p>The price you see is the final price. No surprise fees for wiring, mounting or installation.</p>
         </div>
-        <div class="guar reveal" data-d="2">
+        <div class="guar reveal" data-d="1">
           <div class="g-ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
           <h3>Up to 36 Months Warranty</h3>
           <p>Iron-clad warranty on inverters and batteries for every corporate and advanced system.</p>
         </div>
-        <div class="guar reveal" data-d="3">
+        <div class="guar reveal" data-d="2">
           <div class="g-ico"><svg aria-hidden="true"><use href="#i-clock"/></svg></div>
           <h3>24-Hour Response Time</h3>
           <p>Our engineering team is on standby to respond within 24 hours, anywhere in Nigeria.</p>
@@ -387,18 +469,28 @@
   </section>
 
   <!-- ====== CTA ====== -->
-  <section class="section">
+  <section class="section" style="padding-bottom:0">
     <div class="wrap">
       <div class="cta-band reveal">
         <h2>Ready to <em>kill your generator?</em></h2>
         <p>Tell us your daily fuel spend and your load requirements — we'll spec the exact system you need within 24 hours.</p>
-        <a href="contact.html" class="btn btn-amber">
+        <a href="contact.html" class="btn btn-xl" data-magnet="0.3">
           Get a free consultation
           <svg aria-hidden="true"><use href="#i-arrow"/></svg>
         </a>
       </div>
     </div>
   </section>
+
+  <!-- ====== MARQUEE 3 ====== -->
+  <div class="marquee marquee-ghost" aria-hidden="true" style="margin-top:clamp(3rem,6vw,4.5rem)">
+    <div class="marquee-track">
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Abeigh-Tech</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>abeightech.com.ng</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Solar Engineering</span>
+      <span class="mq-item"><svg><use href="#i-bolt-f"/></svg>Ilorin · Lagos · Abuja</span>
+    </div>
+  </div>
 
 </main>
 
@@ -407,7 +499,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="f-logo">ABEIGH<span style="color:var(--amber)">-</span><em>TECH</em></a>
+        <a href="index.html" class="f-logo">ABEIGH<span class="dot">-</span>TECH</a>
         <p>Premium solar engineering. We don't just install panels — we build reliable, modern power infrastructure tailored to your exact load requirements.</p>
       </div>
       <div class="footer-col">
@@ -425,10 +517,13 @@
           <li><a href="https://wa.me/2349155927815" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp · +234 915 592 7815</a></li>
           <li><a href="tel:+2349155927815"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call +234 915 592 7815</a></li>
           <li><a href="https://www.tiktok.com/@abeightechsolar" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok · @abeightechsolar</a></li>
-          <li><span style="display:inline-flex;align-items:center;gap:0.55rem;color:var(--paper-on-dark);font-size:0.92rem;"><svg aria-hidden="true" style="width:14px;height:14px;color:var(--amber);"><use href="#i-map"/></svg>Egbejila, Boluwaji 2, Ilorin</span></li>
+          <li><a href="contact.html"><svg aria-hidden="true"><use href="#i-map"/></svg>Egbejila, Boluwaji 2, Ilorin</a></li>
         </ul>
       </div>
     </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">Abeigh-Tech</div>
+  <div class="wrap">
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Abeigh-Tech Solar Engineering. All rights reserved.</span>
       <span>abeightech.com.ng</span>
@@ -436,10 +531,13 @@
   </div>
 </footer>
 
-<!-- WhatsApp float -->
+<!-- WhatsApp float + back to top -->
 <a href="https://wa.me/2349155927815" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg aria-hidden="true"><use href="#i-wa"/></svg>
 </a>
+<button id="toTop" class="to-top" aria-label="Back to top">
+  <svg aria-hidden="true"><use href="#i-up"/></svg>
+</button>
 
 <script src="js/main.js" defer></script>
 </body>
