@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://abeightech.com.ng/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://abeightech.com.ng/images/hero1.jpg</image:loc>
+      <image:caption>Abeigh-Tech solar installation on a Nigerian home</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://abeightech.com.ng/systems.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://abeightech.com.ng/portfolio.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://abeightech.com.ng/images/w1.jpg</image:loc>
+      <image:caption>5KVA luxury home solar installation in Lekki, Lagos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://abeightech.com.ng/images/w2.jpg</image:loc>
+      <image:caption>10KVA corporate office solar in Victoria Island</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://abeightech.com.ng/images/w3.jpg</image:loc>
+      <image:caption>20KVA industrial solar complex in Abuja</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://abeightech.com.ng/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
